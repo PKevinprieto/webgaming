@@ -1,0 +1,169 @@
+.header {
+  border-bottom: 4px outset #ea00ff;
+  /* box-shadow: 0px 50px 6px #61606036; */
+  border-radius: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: 130px;
+  width: 100%;
+}
+body {
+  background: linear-gradient(to right, #0a0a0f, #1e0024);
+  min-height: 100vh;
+}
+.logo {
+  color: violet;
+  width: 150px;
+  position: absolute;
+  left: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: auto;
+}
+.navbar {
+  display: flex;
+  background-color: rgba(36, 36, 36, 0.384);
+  height: 50%;
+  width: 50%;
+  border-radius: 25px;
+  border-top: 2px solid #ea00ff;
+  box-shadow: 0px 1px 6px white;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.nav-links a:hover {
+  color: #ff6347;
+}
+.carro {
+  background-color: transparent;
+  border: none;
+  font-size: 30px;
+  position: absolute;
+  right: 40px;
+}
+.main-title {
+  /* background: linear-gradient(to bottom, #ea00ff, #ff6347, #c0009a); */
+  background: linear-gradient(to bottom, #35003a, #ffffff, #ea00ff);
+  box-shadow: inset 7px 0px 10px #ea00ff;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  border-radius: 50px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  width: 300px;
+  font-size: 48px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+.sec1 {
+  display: grid;
+  grid-template-columns: 27% 13% 30% 30%;
+  gap: 40px;
+  align-items: center;
+  padding: 0px 10px;
+  width: 100%;
+  border-bottom: 4px outset #ea00ff;
+  border-radius: 80px;
+}
+.tool {
+  color: rgb(252, 228, 255);
+  width: fit-content;
+  padding: 8px;
+  border: 0.5px solid #ea00ff;
+  border-radius: 100px;
+  gap: 20px;
+  background-color: rgba(148, 146, 146, 0.253);
+}
+.img17 {
+  width: 70%;
+  height: auto;
+  filter: brightness(0.8);
+}
+.main-text {
+  color: rgb(252, 228, 255);
+  width: 100%;
+  font-size: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+  text-align: center;
+}
+.span-text {
+  color: #ea00ff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: 30px;
+}
+.btn {
+  width: fit-content;
+  height: 40px;
+  font-size: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  border: 2px solid #ea00ff;
+  padding: 5px 20px;
+  border-radius: 100px;
+  color: #ea00ff;
+  background-color: rgb(24, 24, 24);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background-color: #ea00ff;
+  color: white;
+  transform: scale(1.05);
+}
+.div-btn {
+  width: fit-content;
+  /* border: 2px solid red; */
+  display: flex;
+  margin-top: 40px;
+  justify-content: flex-start;
+  gap: 20px;
+}
+.titulo-btn {
+  display: flex;
+  flex-direction: column; /* Apila el título, luego los botones, etc. */
+  gap: 1px; /* Espacio entre los elementos de esa columna */
+  margin-left: -50px;
+  align-items: center; /* Alinea todo a la izquierda */
+}
+.info-iphone {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+.etiquetas {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  justify-self: start;
+  width: 100%;
+}
+.foto-iphone {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 50px;
+}
